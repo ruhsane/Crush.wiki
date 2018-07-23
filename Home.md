@@ -26,7 +26,6 @@ NumberTextField subclass of UITextViewCell to display a box to enter the user's 
 RusultTableViewController to display the result (whether matched or waiting for the response) ​
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
 twillio API for sending text messages.
 ​
 # Weekly Milestone
