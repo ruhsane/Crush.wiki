@@ -1,4 +1,6 @@
 # Crush
+Helps users to know if their crush likes them back.
+
 Allows users to enter their crush's number and the app will automatically send an anonymous text to their crush saying someone liked you on this app, if you want to know if she/he is the one you are thinking of right now, download the app and enter her/his number. When their crush's entered number matches the user's number that sent out the text message, they will become a couple on the app. If the numbers do not match, user B would not know who sent the message.
 
 ## Audience
