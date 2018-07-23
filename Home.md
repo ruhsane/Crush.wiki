@@ -36,14 +36,12 @@ twillio API for sending text messages.
 - figure out how to match their accounts
 ​
 ## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
 - finish building of the "matched" part
 - storyboard for matched couple's page
- -matched date
- -daily tasks for couple etc
+ - matched date
+ - daily tasks for couple etc
 ​
 ## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
 -Finalize layout and design 
 -Push to App store
 -App Description
