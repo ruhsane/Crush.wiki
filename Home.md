@@ -11,21 +11,24 @@ A user opens the app and enters their crush's number. They will get a notificati
 
 # Technical
 ## Models
-* number firebase model
-* * user's number: integer
-* * crush's number: integer
+* LOVE firebase model
+** sender's number: integer
+** receiver's number: integer
 
 
 ## Views
-EnterTableViewCell subclass of UITableViewCell to display a box to enter the user's crush's number 
-RusultTableViewCell subclass of UITableViewCell to display the result (whether matched or waiting for the response) ​
-
-
- ​
-## Controllers
 NumberTextField subclass of UITextViewCell to display a box to enter the user's number
 NumberTextField subclass of UITextViewCell to display a box to enter the user's crush's number
 RusultTableViewController to display the result (whether matched or waiting for the response) ​
+
+ ​
+## Controllers
+EnterNumberTableViewControllers to display a box enter the user's crush's number 
+RusultTableViewControllers to display the result (whether matched or waiting for the response) ​
+NotMatchedTableViewControllers to show user B's entered number did not match the sender's number
+ProfileViewControllers to login with phone number
+CheckedViewControllers to display a screen if a user already entered a number to check who it is that sent the message and did not match. (so the user has to wait a week to enter another number)
+
 ​
 ## Other
 twillio API for sending text messages.
@@ -36,9 +39,11 @@ twillio API for sending text messages.
 - Set up Storyboard
 - implementing twillio API (be able to send the text message to the entered number)
 - figure out how to match their accounts
+- finish building of the "matched" part
+
 ​
 ## Week 5 - Finish Features
-* finish building of the "matched" part
+* finish not-matched view controllers
 * storyboard for matched couple's page
 ** matched date
 ** daily tasks for couple etc
