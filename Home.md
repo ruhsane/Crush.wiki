@@ -36,10 +36,10 @@ twillio API for sending text messages.
 - figure out how to match their accounts
 ​
 ## Week 5 - Finish Features
-- finish building of the "matched" part
-- storyboard for matched couple's page
- - matched date
- - daily tasks for couple etc
+* finish building of the "matched" part
+* storyboard for matched couple's page
+** matched date
+** daily tasks for couple etc
 ​
 ## Week 6 - Polish
 -Finalize layout and design 
