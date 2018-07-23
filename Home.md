@@ -8,11 +8,11 @@ Anyone who has a crush and want to know if the other one feels the same way.
 A user opens the app and enters their crush's number. They will get a notification if their crush entered their number as well, and will become a couple on the app. 
 
 # Technical
-## 'number' firebase model
-'user's number: integer'
-'crush's number: integer'
+## Models
+* number firebase model
+* * user's number: integer
+* * crush's number: integer
 
-[What data are we dealing with? What classes will we create for that data?]
 
 ## Views
 EnterTableViewCell subclass of UITableViewCell to display a box to enter the user's crush's number 
